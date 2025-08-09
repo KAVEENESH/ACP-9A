@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALARM</title>
+    <style>
+        *{
+            color: rgb(0, 227, 223);
+            font-family: Courier ;
+            background-color: black;
+        }
+        *{
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        *:hover{
+            transform: scale(1.04);
+            color: rgb(255, 255, 255);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Clock</h1>
+    <script>
+        var a=12;
+        var b=12;
+        var c=24;
+        var d=12;
+        var e=null;
+        var f;
+        document.write("day time: " +a )
+        document.write("<br>")
+        document.write("night time: " +b)
+        document.write("<br>")
+        document.write("half day equal to full day time: " +(c==d))
+        document.write("<br>")
+        document.write("time: " + e )
+        document.write("<br>")
+         document.write("sleep time: " + f )
+         document.write("<br>")
+    </script>
+    <button style="background-color: rgb(245, 0, 0);" id="by">Time</button>
+    <p id="hour"></p><br>
+    <p id="greet"></p>
+    <script>
+        document.getElementById("by").onclick=function(){
+                var greeting;
+                var time = new Date().getHours();
+                if (time < 10) {
+                    greeting = "Good morning";
+                }
+                else if (time < 20) {
+                    greeting = "Good day";}
+                 else {
+                        greeting = "Good evening";
+                    }
+                    document.getElementById("hour").innerHTML = " Hour " + time;
+                    document.getElementById("greet").innerHTML = greeting;}
+    </script>
+    <h1>hours in day</h1>
+    <p id="no"></p>
+    <script>
+        var text ="";
+        var i=1;
+        while(i<13){
+            text += "<br> hour " +i;i++
+        }
+        document.getElementById("no").innerHTML= text;
+    </script>
+</body>
+</html>
